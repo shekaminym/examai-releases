@@ -1,6 +1,6 @@
 # EXAM AI — завантаження для Windows
 
-Тут лежать лише готові файли релізів EXAM AI. Сайт: **https://getexamai.netlify.app**
+Тут лежать лише готові файли релізів EXAM AI. Сайт: **https://getexamai.com**
 
 Останній випуск — у розділі [Releases](https://github.com/shekaminym/examai-releases/releases/latest):
 
@@ -11,4 +11,4 @@
 
 Якщо Windows блокує інсталятор (Smart App Control, помилка 4551), не вимикай захист: встанови EXAM AI з Microsoft Store або напиши на examai.support@gmail.com.
 
-Умови: https://getexamai.netlify.app/terms · Конфіденційність: https://getexamai.netlify.app/privacy
+Умови: https://getexamai.com/terms · Конфіденційність: https://getexamai.com/privacy
