@@ -9,6 +9,6 @@
 
 Контрольні суми SHA-256 указані в описі кожного релізу.
 
-Якщо Windows блокує інсталятор (Smart App Control, помилка 4551), не вимикай захист: встанови EXAM AI з Microsoft Store або напиши на examai.support@gmail.com.
+Якщо Windows блокує інсталятор (Smart App Control, помилка 4551), не вимикай захист: встанови EXAM AI з Microsoft Store або напиши на support@getexamai.com.
 
 Умови: https://getexamai.com/terms · Конфіденційність: https://getexamai.com/privacy
